@@ -1,0 +1,66 @@
+[
+  {
+    "query": "This GPUI view rebuilds every frame while a spinner is visible. Find why and fix it.",
+    "should_trigger": true
+  },
+  {
+    "query": "Add a 50k-row track table to our gpui app without making scrolling slow.",
+    "should_trigger": true
+  },
+  {
+    "query": "Bind ctrl-f to a search action in this GPUI window, but not while an input has focus.",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a #[gpui::test] that proves the toolbar is not re-rendered when the playlist changes.",
+    "should_trigger": true
+  },
+  {
+    "query": "Upgrade our vendored gpui-component fork to the new release and keep our patches.",
+    "should_trigger": true
+  },
+  {
+    "query": "Our app idles at 8% CPU with nothing moving. It's built on Zed's GPUI.",
+    "should_trigger": true
+  },
+  {
+    "query": "Draw a scrolling waveform with canvas and paint_path in this gpui-kit app.",
+    "should_trigger": true
+  },
+  {
+    "query": "After a popup menu item opens a dialog in our GPUI window, keyboard shortcuts stop working once the dialog closes.",
+    "should_trigger": true
+  },
+  {
+    "query": "Fix this egui immediate-mode panel layout.",
+    "should_trigger": false
+  },
+  {
+    "query": "Tighten Tauri capabilities for the desktop shell.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a Zed editor extension that adds a slash command.",
+    "should_trigger": false
+  },
+  {
+    "query": "Speed up this Bevy UI system that rebuilds nodes every frame.",
+    "should_trigger": false
+  },
+  {
+    "query": "Review this WinUI 3 XAML page for binding mistakes.",
+    "should_trigger": false
+  },
+  {
+    "query": "Port this iced application's subscription to a new tokio runtime.",
+    "should_trigger": false
+  },
+  {
+    "query": "Harden this clap CLI's exit codes.",
+    "should_trigger": false
+  },
+  {
+    "query": "Optimize FlatList rendering in this React Native screen.",
+    "should_trigger": false
+  }
+]

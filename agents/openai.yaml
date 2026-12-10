@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPUI App"
+  short_description: "Build, review and profile GPUI apps."
+  default_prompt: "Use $gpui-app on this GPUI project. Identify the locked GPUI flavor first, keep notify and frame requests scoped, and prove changes at the cheapest seam."
